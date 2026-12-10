@@ -34,9 +34,14 @@ export function filterAndSortProperties(rawList, filters = {}) {
   }
 
   if (category && category !== "All Types") {
+    const catLower = category.toLowerCase();
     results = results.filter(p => {
       const type = (p.propertyType || p.type || "").toLowerCase();
-      return type.includes(category.toLowerCase());
+      if (catLower.includes("villa")) return type.includes("villa");
+      if (catLower.includes("plot")) return type.includes("plot") || type.includes("land");
+      if (catLower.includes("commercial")) return type.includes("commercial") || type.includes("office") || type.includes("showroom");
+      if (catLower.includes("apartment")) return type.includes("apartment");
+      return type.includes(catLower);
     });
   }
 
