@@ -74,8 +74,9 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
-        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['"Poppins"', '"Montserrat"', 'system-ui', 'sans-serif'],
+        serif: ['"Roboto"', '"Poppins"', 'system-ui', 'sans-serif'],
+        monts: ['"Montserrat"', 'sans-serif'],
       },
       boxShadow: {
         modal: '0 25px 50px -12px rgba(15, 17, 23, 0.25)',
