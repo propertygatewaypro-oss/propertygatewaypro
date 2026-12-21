@@ -3,14 +3,12 @@ import { useSearchParams, Link } from 'react-router-dom';
 import { 
   Phone, 
   Mail, 
-  MapPin, 
   Clock, 
   Send, 
   ShieldCheck, 
   CheckCircle2, 
   Building2, 
-  Coins,
-  ExternalLink
+  Coins
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { BRAND } from '../utils/constants';
@@ -173,8 +171,8 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen bg-[#FAF9F6] pb-16 sm:pb-20">
       <SEO
-        title="Contact Property Gateway | Real Estate Advisory Saidapet, Chennai"
-        description="Connect directly with Property Gateway real estate consultants in Saidapet, Chennai. Call +91 75989 54635 or schedule a personalized property site inspection across OMR, ECR & Central Chennai."
+        title="Contact Property Gateway | Real Estate Advisory Chennai"
+        description="Connect directly with Property Gateway real estate consultants in Chennai. Call +91 75989 54635 or schedule a personalized property site inspection across OMR, ECR & Central Chennai."
         canonicalUrl="/contact"
         schemaData={contactSchema}
       />
@@ -303,35 +301,13 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Physical Headquarters & Timings */}
+            {/* Consultation Timings & Inquiries */}
             <div className="bg-white p-6 sm:p-7 rounded-3xl border border-slate-200/90 shadow-2xs space-y-5">
               <h3 className="font-serif font-bold text-lg text-slate-900 flex items-center justify-between pb-3 border-b border-slate-100">
-                <span>Advisory Headquarters</span>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">
-                  CHENNAI
-                </span>
+                <span>Advisory Desk</span>
               </h3>
 
               <div className="space-y-4 text-xs sm:text-sm">
-                <div className="flex items-start gap-3.5">
-                  <div className="w-9 h-9 rounded-xl bg-amber-50 border border-amber-200/70 flex items-center justify-center text-[#A88548] shrink-0 mt-0.5">
-                    <MapPin className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <strong className="block text-slate-900 font-semibold mb-0.5">Office Address</strong>
-                    <p className="text-slate-600 leading-relaxed text-xs sm:text-sm">{BRAND.address}</p>
-                    <a
-                      href={`https://maps.google.com/?q=${encodeURIComponent(BRAND.name + ' ' + BRAND.address)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#A88548] hover:underline mt-1.5"
-                    >
-                      <span>Open in Google Maps</span>
-                      <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
-                  </div>
-                </div>
-
                 <div className="flex items-start gap-3.5">
                   <div className="w-9 h-9 rounded-xl bg-amber-50 border border-amber-200/70 flex items-center justify-center text-[#A88548] shrink-0 mt-0.5">
                     <Clock className="w-4 h-4" />

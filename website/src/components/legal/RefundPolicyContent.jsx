@@ -249,7 +249,6 @@ export default function RefundPolicyContent() {
           <p><strong className="text-[#A88548]">Entity:</strong> {BRAND.name} (TNRERA {BRAND.reraId})</p>
           <p><strong className="text-[#A88548]">Email:</strong> <a href={`mailto:${BRAND.email}`} className="text-emerald-400 hover:underline">{BRAND.email}</a></p>
           <p><strong className="text-[#A88548]">Phone:</strong> <a href={`tel:${BRAND.phone}`} className="text-emerald-400 hover:underline">{BRAND.phoneDisplay}</a></p>
-          <p><strong className="text-[#A88548]">Office:</strong> {BRAND.address}</p>
         </div>
       </section>
 

@@ -46,7 +46,6 @@ export default function PrivacyPolicyContent() {
         <div className="bg-[#FAF9F6] border border-[#E7E2D8] rounded-2xl p-4 sm:p-5 space-y-1.5 text-xs font-mono">
           <p><strong className="text-[#181B22]">Data Fiduciary Entity:</strong> {BRAND.name}</p>
           <p><strong className="text-[#181B22]">TNRERA Agent Registration:</strong> {BRAND.reraId}</p>
-          <p><strong className="text-[#181B22]">Registered Advisory Office:</strong> {BRAND.address}</p>
           <p><strong className="text-[#181B22]">Authorized Digital Desk:</strong> {BRAND.email} | {BRAND.phoneDisplay}</p>
         </div>
       </section>
@@ -396,7 +395,6 @@ export default function PrivacyPolicyContent() {
           <p><strong className="text-[#A88548]">Entity:</strong> {BRAND.name} (TNRERA {BRAND.reraId})</p>
           <p><strong className="text-[#A88548]">Official Email:</strong> <a href={`mailto:${BRAND.email}`} className="text-emerald-400 hover:underline">{BRAND.email}</a></p>
           <p><strong className="text-[#A88548]">Helpline:</strong> <a href={`tel:${BRAND.phone}`} className="text-emerald-400 hover:underline">{BRAND.phoneDisplay}</a></p>
-          <p><strong className="text-[#A88548]">Registered Office:</strong> {BRAND.address}</p>
           <p><strong className="text-[#A88548]">Response Timeline:</strong> Formal grievance acknowledgement within 24 hours; resolution within 30 statutory days.</p>
         </div>
       </section>

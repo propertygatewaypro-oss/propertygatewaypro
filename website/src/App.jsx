@@ -15,7 +15,6 @@ import { usePsychologicalModalTrigger } from './hooks/usePsychologicalModalTrigg
 const HomePage = lazy(() => import('./pages/HomePage'));
 const PropertiesPage = lazy(() => import('./pages/PropertiesPage'));
 const PropertyDetailPage = lazy(() => import('./pages/PropertyDetailPage'));
-const AboutPage = lazy(() => import('./pages/AboutPage'));
 const ServicesPage = lazy(() => import('./pages/ServicesPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
 const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage'));
@@ -74,10 +73,6 @@ function AppContent() {
           <Route 
             path="/property/:slug" 
             element={<PropertyDetailPage onOpenVisitModal={handleOpenVisitModal} />} 
-          />
-          <Route 
-            path="/about" 
-            element={<AboutPage onOpenVisitModal={handleOpenVisitModal} />} 
           />
           <Route 
             path="/services" 

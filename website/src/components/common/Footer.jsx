@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, ShieldCheck } from 'lucide-react';
+import { Phone, Mail, ShieldCheck } from 'lucide-react';
 import { BRAND } from '../../utils/constants';
 import { useDynamicLocations } from '../../hooks/useDynamicLocations';
 
@@ -199,20 +199,6 @@ export default function Footer() {
                 >
                   <Mail className="w-4 h-4 text-[#A88548] shrink-0 group-hover:scale-110 transition-transform duration-200" />
                   <span className="truncate">{BRAND.email}</span>
-                </a>
-              </div>
-              <div>
-                <a 
-                  href={`https://maps.google.com/?q=${encodeURIComponent(BRAND.name + ' ' + BRAND.address)}`}
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="flex items-start gap-2.5 py-0.5 group"
-                  aria-label="View office on Google Maps"
-                >
-                  <MapPin className="w-4 h-4 text-[#A88548] shrink-0 mt-0.5 group-hover:scale-110 transition-transform duration-200" />
-                  <span className="leading-snug text-slate-600 group-hover:text-[#1E232F] text-xs sm:text-[13px] transition-colors">
-                    {BRAND.address}
-                  </span>
                 </a>
               </div>
             </div>

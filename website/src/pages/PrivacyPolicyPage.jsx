@@ -273,7 +273,6 @@ export default function PrivacyPolicyPage() {
               <p><strong className="text-[#181B22]">Compliance & Grievance Officer:</strong> Grievance Officer, Property Gateway</p>
               <p><strong className="text-[#181B22]">Official Email:</strong> <a href={`mailto:${BRAND.email}`} className="text-[#A88548] hover:underline">{BRAND.email}</a></p>
               <p><strong className="text-[#181B22]">Advisory Helpline:</strong> <a href={`tel:${BRAND.phone}`} className="text-[#A88548] hover:underline">{BRAND.phoneDisplay}</a></p>
-              <p><strong className="text-[#181B22]">Registered Office Address:</strong> {BRAND.address}</p>
             </div>
             <p className="text-xs text-slate-500 pt-2 font-mono">
               Written grievances will be acknowledged within 48 hours and addressed diligently in accordance with applicable Indian dispute resolution guidelines.

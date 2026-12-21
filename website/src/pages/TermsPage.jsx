@@ -82,7 +82,6 @@ export default function TermsPage() {
               <p><strong className="text-[#181B22]">Firm Name:</strong> {BRAND.name}</p>
               <p><strong className="text-[#181B22]">Regulatory Authority:</strong> Tamil Nadu Real Estate Regulatory Authority (TNRERA)</p>
               <p><strong className="text-[#181B22]">Registration Certificate:</strong> {BRAND.reraId}</p>
-              <p><strong className="text-[#181B22]">Principal Office:</strong> {BRAND.address}</p>
               <p><strong className="text-[#181B22]">Corporate Contact:</strong> {BRAND.email} | {BRAND.phoneDisplay}</p>
             </div>
           </section>
@@ -272,7 +271,6 @@ export default function TermsPage() {
               <p><strong className="text-[#181B22]">TNRERA Registration:</strong> {BRAND.reraId}</p>
               <p><strong className="text-[#181B22]">Official Email:</strong> <a href={`mailto:${BRAND.email}`} className="text-[#A88548] hover:underline">{BRAND.email}</a></p>
               <p><strong className="text-[#181B22]">Helpline:</strong> <a href={`tel:${BRAND.phone}`} className="text-[#A88548] hover:underline">{BRAND.phoneDisplay}</a></p>
-              <p><strong className="text-[#181B22]">Office Address:</strong> {BRAND.address}</p>
             </div>
             <p className="text-xs text-slate-500 pt-2 font-mono">
               Official legal inquiries will be processed within standard business hours Monday through Saturday.

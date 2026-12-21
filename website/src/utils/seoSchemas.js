@@ -20,19 +20,6 @@ export function getRealEstateAgentSchema() {
     "telephone": "+91-7598954635",
     "email": BRAND.email,
     "priceRange": "₹₹₹",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "25, Alandur Road",
-      "addressLocality": "Saidapet",
-      "addressRegion": "Tamil Nadu",
-      "postalCode": "600015",
-      "addressCountry": "IN"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 13.0213,
-      "longitude": 80.2231
-    },
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",

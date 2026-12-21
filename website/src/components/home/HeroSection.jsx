@@ -178,8 +178,7 @@ export default function HeroSection() {
         {/* Top Header with Headline */}
         <div className="max-w-2xl animate-hero-fade-up mb-5 sm:mb-6">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-extrabold tracking-tight text-[#181B22] leading-[1.14]">
-            No Brokerage.<span className="text-[#A88548]">*</span> <br className="hidden sm:inline" />
-            <span className="text-[#181B22]">Verified Chennai Properties.</span>
+            Verified Chennai Properties.
           </h1>
           <p className="text-sm sm:text-base text-slate-600 font-sans mt-2 sm:mt-2.5 max-w-xl leading-relaxed">
             Find your perfect home with direct developer pricing across prime corridors.

@@ -62,7 +62,6 @@ export default function TermsOfServiceContent() {
         <div className="bg-[#FAF9F6] border border-[#E7E2D8] rounded-2xl p-4 sm:p-5 space-y-1.5 text-xs font-mono">
           <p><strong className="text-[#181B22]">Licensed Real Estate Agent:</strong> {BRAND.name}</p>
           <p><strong className="text-[#181B22]">TNRERA Registration Number:</strong> {BRAND.reraId}</p>
-          <p><strong className="text-[#181B22]">Registered Office Address:</strong> {BRAND.address}</p>
           <p><strong className="text-[#181B22]">Statutory Jurisdiction:</strong> Chennai, Tamil Nadu, Republic of India</p>
         </div>
       </section>
@@ -388,7 +387,6 @@ export default function TermsOfServiceContent() {
           <p><strong className="text-[#A88548]">TNRERA Registration:</strong> {BRAND.reraId}</p>
           <p><strong className="text-[#A88548]">Legal Communications:</strong> <a href={`mailto:${BRAND.email}`} className="text-emerald-400 hover:underline">{BRAND.email}</a></p>
           <p><strong className="text-[#A88548]">Telephone Helpline:</strong> <a href={`tel:${BRAND.phone}`} className="text-emerald-400 hover:underline">{BRAND.phoneDisplay}</a></p>
-          <p><strong className="text-[#A88548]">Office Address:</strong> {BRAND.address}</p>
         </div>
       </section>
 

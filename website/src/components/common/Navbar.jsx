@@ -33,7 +33,6 @@ export default function Navbar({ onOpenRequirementModal }) {
 
   const isHomeActive = location.pathname === '/' && !location.search;
   const isPropertiesActive = location.pathname.startsWith('/properties');
-  const isAboutActive = location.pathname.startsWith('/about');
   const isServicesActive = location.pathname.startsWith('/services');
   const isContactActive = location.pathname.startsWith('/contact');
 
@@ -91,18 +90,6 @@ export default function Navbar({ onOpenRequirementModal }) {
               }`}
             >
               Properties
-            </Link>
-
-            {/* About Us */}
-            <Link
-              to="/about"
-              className={`py-1 text-[14px] xl:text-[15px] font-medium transition-colors whitespace-nowrap ${
-                isAboutActive 
-                  ? 'text-[#A88548] font-bold' 
-                  : 'text-[#2D3748] hover:text-[#A88548]'
-              }`}
-            >
-              About Us
             </Link>
 
             {/* Services (Direct Link) */}
@@ -252,19 +239,6 @@ export default function Navbar({ onOpenRequirementModal }) {
                 }`}
               >
                 <span>Properties</span>
-                <ChevronRight className="w-4 h-4 text-slate-400" />
-              </Link>
-
-              <Link
-                to="/about"
-                onClick={() => setMobileMenuOpen(false)}
-                className={`flex items-center justify-between px-3.5 py-3 rounded-xl text-sm font-medium transition-all ${
-                  isAboutActive 
-                    ? 'text-[#7D5D2A] bg-[#A88548]/12 font-bold border-l-4 border-[#A88548] pl-3' 
-                    : 'text-[#1E232F] hover:text-[#A88548] hover:bg-[#FAF9F6]'
-                }`}
-              >
-                <span>About Us</span>
                 <ChevronRight className="w-4 h-4 text-slate-400" />
               </Link>
 

@@ -800,9 +800,6 @@ export default function ServicesPage() {
 
               <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 pt-1 text-xs text-slate-600">
                 <div>
-                  <strong className="text-[#1E232F]">Advisory Office:</strong> {BRAND.address}
-                </div>
-                <div>
                   <strong className="text-[#1E232F]">TNRERA:</strong> {BRAND.reraId}
                 </div>
               </div>
