@@ -47,7 +47,11 @@
 .text-gold-metallic {
   background: linear-gradient(135deg, #7D5D2A 0%, #B8914B 35%, #E5C985 68%, #9E7D3C 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding-right: 0.12em;
 }
 
 /* Hide scrollbar utility */

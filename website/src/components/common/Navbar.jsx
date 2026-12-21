@@ -39,105 +39,77 @@ export default function Navbar({ onOpenRequirementModal }) {
   return (
     <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-[#E7E2D8] shadow-[0_4px_25px_rgba(20,25,35,0.06)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <nav 
-          className="flex items-center justify-between h-[74px] sm:h-[80px]"
+        <nav
+          className="flex items-center justify-between gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-6 h-[72px] sm:h-[78px]"
           aria-label="Main Navigation"
         >
           {/* 1. LEFT WING: BRAND LOGO & WORDMARK */}
-          <div className="flex-1 flex items-center justify-start min-w-0">
-            <Link to="/" className="flex items-center group shrink-0">
+          <div className="flex items-center justify-start min-w-0 lg:justify-self-start">
+            <Link to="/" className="inline-flex items-center group shrink-0">
               {/* Slate/Ivory Rounded Badge with Gold Architectural Emblem */}
-              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#FAF9F6] border border-[#A88548]/45 flex items-center justify-center p-1 shadow-xs group-hover:scale-105 transition-transform shrink-0">
-                <img 
-                  src="/logo.png" 
-                  alt="Property Gateway Emblem" 
-                  className="w-full h-full object-contain" 
+              <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-[#FAF9F6] border border-[#A88548]/45 flex items-center justify-center p-1 shadow-xs group-hover:scale-105 transition-transform shrink-0">
+                <img
+                  src="/logo.png"
+                  alt="Property Gateway Emblem"
+                  className="w-full h-full object-contain"
                 />
               </div>
 
               {/* Subtle Vertical Divider */}
-              <div className="h-6 sm:h-7 w-[1.5px] bg-[#E7E2D8] mx-3 sm:mx-3.5 shrink-0" />
+              <div className="h-5 sm:h-7 w-[1.5px] bg-[#E7E2D8] mx-2.5 sm:mx-3.5 shrink-0" />
 
               {/* Brand Typography in Architectural Slate */}
-              <span className="font-serif font-bold text-[19px] sm:text-[21px] xl:text-[22px] text-[#1E232F] tracking-tight leading-none group-hover:text-[#A88548] transition-colors whitespace-nowrap">
+              <span className="font-serif font-bold text-[17px] sm:text-[21px] xl:text-[22px] text-[#1E232F] tracking-tight leading-none group-hover:text-[#A88548] transition-colors whitespace-nowrap">
                 Property Gateway
               </span>
             </Link>
           </div>
 
           {/* 2. CENTER: DESKTOP NAVIGATION LINKS (Mathematically Centered) */}
-          <div className="hidden lg:flex items-center justify-center gap-5 xl:gap-7 2xl:gap-8 shrink-0">
-            
-            {/* Home */}
-            <Link
-              to="/"
-              className={`py-1 text-[14px] xl:text-[15px] font-medium transition-colors whitespace-nowrap ${
-                isHomeActive 
-                  ? 'text-[#A88548] font-bold' 
-                  : 'text-[#2D3748] hover:text-[#A88548]'
-              }`}
-            >
-              Home
-            </Link>
-
-            {/* Properties (Direct Link) */}
-            <Link
-              to="/properties"
-              className={`py-1 text-[14px] xl:text-[15px] font-medium transition-colors whitespace-nowrap ${
-                isPropertiesActive 
-                  ? 'text-[#A88548] font-bold' 
-                  : 'text-[#2D3748] hover:text-[#A88548]'
-              }`}
-            >
-              Properties
-            </Link>
-
-            {/* Services (Direct Link) */}
-            <Link
-              to="/services"
-              className={`py-1 text-[14px] xl:text-[15px] font-medium transition-colors whitespace-nowrap ${
-                isServicesActive 
-                  ? 'text-[#A88548] font-bold' 
-                  : 'text-[#2D3748] hover:text-[#A88548]'
-              }`}
-            >
-              Services
-            </Link>
-
-            {/* Contact */}
-            <Link
-              to="/contact"
-              className={`py-1 text-[14px] xl:text-[15px] font-medium transition-colors whitespace-nowrap ${
-                isContactActive 
-                  ? 'text-[#A88548] font-bold' 
-                  : 'text-[#2D3748] hover:text-[#A88548]'
-              }`}
-            >
-              Contact
-            </Link>
-
+          <div className="hidden lg:flex items-center justify-center gap-7 xl:gap-9 lg:justify-self-center shrink-0">
+            {[
+              { to: '/', label: 'Home', active: isHomeActive },
+              { to: '/properties', label: 'Properties', active: isPropertiesActive },
+              { to: '/services', label: 'Services', active: isServicesActive },
+              { to: '/contact', label: 'Contact', active: isContactActive },
+            ].map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className={`relative inline-flex items-center py-2 text-[14px] xl:text-[15px] font-semibold leading-none transition-colors whitespace-nowrap ${
+                  item.active
+                    ? 'text-[#A88548]'
+                    : 'text-[#2D3748] hover:text-[#A88548]'
+                }`}
+              >
+                <span>{item.label}</span>
+                {item.active && (
+                  <span className="absolute bottom-0 left-0 right-0 h-[2px] rounded-full bg-[#A88548]" />
+                )}
+              </Link>
+            ))}
           </div>
 
           {/* 3. RIGHT WING: DIRECT DIAL CTA & MOBILE TOGGLE */}
-          <div className="flex-1 flex items-center justify-end shrink-0">
+          <div className="flex items-center justify-end shrink-0 lg:justify-self-end">
             {/* Desktop Direct Dial CTA */}
             <div className="hidden lg:flex items-center">
               <a
                 href={`tel:${BRAND.phone}`}
-                className="flex items-center gap-2 h-[40px] xl:h-[42px] px-3.5 xl:px-4 rounded-xl bg-gold-metallic text-white transition-all duration-200 text-xs xl:text-[13.5px] font-bold tracking-wide group shrink-0 shadow-md shadow-[#A88548]/30 active:scale-[0.98]"
+                className="inline-flex items-center justify-center gap-2 h-[40px] xl:h-[42px] px-4 rounded-xl bg-gold-metallic text-white transition-all duration-200 text-xs xl:text-[13.5px] font-bold tracking-wide group shrink-0 shadow-md shadow-[#A88548]/30 active:scale-[0.98]"
                 aria-label={`Direct Call: ${BRAND.phoneDisplay}`}
                 title={`Direct Call: ${BRAND.phoneDisplay}`}
               >
                 <Phone className="w-3.5 h-3.5 text-white fill-current transition-colors shrink-0" />
-                <span className="font-mono tracking-tight whitespace-nowrap">{BRAND.phoneDisplay}</span>
+                <span className="font-mono tracking-tight whitespace-nowrap leading-none">{BRAND.phoneDisplay}</span>
               </a>
             </div>
 
             {/* Mobile Controls */}
-            <div className="flex lg:hidden items-center gap-2">
+            <div className="flex lg:hidden items-center gap-1.5 sm:gap-2">
               <a
                 href={`tel:${BRAND.phone}`}
-                className="p-2 rounded-xl text-[#A88548] hover:bg-slate-100 transition-colors"
+                className="p-2 rounded-xl text-[#A88548] hover:bg-slate-100 transition-colors inline-flex items-center justify-center"
                 aria-label={`Call ${BRAND.phoneDisplay}`}
                 title={`Call ${BRAND.phoneDisplay}`}
               >
@@ -145,7 +117,7 @@ export default function Navbar({ onOpenRequirementModal }) {
               </a>
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 rounded-xl text-[#1E232F] hover:bg-slate-100 hover:text-[#A88548] focus:outline-none transition-colors"
+                className="p-2 rounded-xl text-[#1E232F] hover:bg-slate-100 hover:text-[#A88548] focus:outline-none transition-colors inline-flex items-center justify-center"
                 aria-label="Toggle Navigation"
               >
                 {mobileMenuOpen ? <X className="w-5 h-5 text-[#1E232F]" /> : <Menu className="w-5 h-5 text-[#1E232F]" />}
