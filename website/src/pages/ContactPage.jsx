@@ -168,7 +168,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] pb-16 sm:pb-20">
+    <div className="min-h-screen bg-[#FAF9F6] pb-8 sm:pb-12">
       <SEO
         title="Contact Property Gateway | Real Estate Advisory Chennai"
         description="Connect directly with Property Gateway real estate consultants in Chennai. Call +91 75989 54635 or schedule a personalized property site inspection across OMR, ECR & Central Chennai."
@@ -177,7 +177,7 @@ export default function ContactPage() {
       />
       
       {/* 1. EDITORIAL HERO SECTION */}
-      <section className="bg-[#FAF9F6] text-[#1E232F] pt-10 pb-12 sm:pt-14 sm:pb-16 border-b border-[#E7E2D8] relative overflow-hidden">
+      <section className="bg-[#FAF9F6] text-[#1E232F] pt-7 pb-8 sm:pt-9 sm:pb-10 border-b border-[#E7E2D8] relative overflow-hidden">
         {/* Architectural Grid Texture */}
         <div 
           className="absolute inset-0 opacity-10 pointer-events-none"
@@ -192,7 +192,7 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           
           {/* Breadcrumb Navigation */}
-          <nav className="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium">
+          <nav className="flex items-center gap-2 text-xs text-slate-500 mb-3 font-medium">
             <Link to="/" className="hover:text-[#A88548] transition-colors">Home</Link>
             <span>/</span>
             <span className="text-[#A88548] font-bold">Contact Us</span>
@@ -217,7 +217,7 @@ export default function ContactPage() {
           </div>
 
           {/* 3 Quick Value Tickers */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 pt-6 border-t border-[#E7E2D8] max-w-3xl">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mt-5 pt-4 border-t border-[#E7E2D8] max-w-3xl">
             <div className="flex items-center gap-3 text-xs sm:text-sm text-slate-700 font-medium">
               <div className="w-8 h-8 rounded-lg bg-[#A88548]/15 flex items-center justify-center text-[#7D5D2A] shrink-0">
                 <Building2 className="w-4 h-4" />
@@ -241,18 +241,18 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* 2. MAIN CONTENT GRID (Generous Spacing & Gaps) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      {/* 2. MAIN CONTENT GRID */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
           
-          {/* LEFT COLUMN: Fast Connect (5 cols) */}
-          <div className="lg:col-span-5 space-y-6">
+          {/* LEFT COLUMN: Fast Connect (5 cols, sticky on desktop) */}
+          <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-4">
             
             {/* 1-Tap Fast Contact Card */}
-            <div className="bg-white text-[#1E232F] p-6 sm:p-7 rounded-3xl border border-[#E7E2D8] shadow-xl relative overflow-hidden">
+            <div className="bg-white text-[#1E232F] p-5 sm:p-6 rounded-3xl border border-[#E7E2D8] shadow-xl relative overflow-hidden">
               <div className="absolute top-0 right-0 w-48 h-48 bg-[#A88548]/10 rounded-full blur-2xl pointer-events-none" />
 
-              <div className="relative z-10 space-y-5">
+              <div className="relative z-10 space-y-4">
                 <div className="flex items-center justify-between pb-3 border-b border-[#E7E2D8]">
                   <span className="text-[11px] font-mono uppercase tracking-widest text-[#7D5D2A] font-bold">
                     IMMEDIATE ASSISTANCE
@@ -302,13 +302,13 @@ export default function ContactPage() {
 
           </div>
 
-          {/* RIGHT COLUMN: Generous, Well-Spaced Inquiry Form (7 cols) */}
+          {/* RIGHT COLUMN: Inquiry Form (7 cols) */}
           <div className="lg:col-span-7">
-            <div className="bg-white p-6 sm:p-8 lg:p-10 rounded-3xl border border-slate-200/90 shadow-sm">
+            <div className="bg-white p-5 sm:p-7 rounded-3xl border border-slate-200/90 shadow-sm">
               
               {/* Form State Success Message */}
               {status === 'success' ? (
-                <div className="py-12 px-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-4">
+                <div className="py-10 px-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-4">
                   <div className="w-14 h-14 rounded-full bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700 mx-auto">
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
@@ -326,7 +326,7 @@ export default function ContactPage() {
                   </button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-6">
+                <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
                   
                   {/* Honeypot field (hidden from real users) */}
                   <div className="hidden" aria-hidden="true">
@@ -343,7 +343,7 @@ export default function ContactPage() {
                   </div>
 
                   {/* Simple Text Header */}
-                  <div className="border-b border-slate-100 pb-5">
+                  <div className="border-b border-slate-100 pb-4">
                     <h3 className="text-xl sm:text-2xl font-serif font-bold text-slate-900 tracking-tight">
                       {propertyParam 
                         ? `Inquire About ${propertyParam}` 
@@ -403,10 +403,10 @@ export default function ContactPage() {
                     </div>
                   </div>
 
-                  {/* 2. NAME & PHONE INPUTS (Well-Spaced Grid) */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                  {/* 2. NAME & PHONE INPUTS */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="name" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      <label htmlFor="name" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
                         Your Full Name *
                       </label>
                       <input
@@ -417,12 +417,12 @@ export default function ContactPage() {
                         placeholder="e.g. Anand Sundaram"
                         value={formData.name}
                         onChange={handleChange}
-                        className="w-full text-sm px-4 py-3.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-[#FAF9F6]/40 focus:bg-white transition-all shadow-2xs"
+                        className="w-full text-sm px-3.5 py-2.5 sm:py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-[#FAF9F6]/40 focus:bg-white transition-all shadow-2xs"
                       />
                     </div>
 
                     <div>
-                      <label htmlFor="phone" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      <label htmlFor="phone" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
                         WhatsApp / Phone Number *
                       </label>
                       <input
@@ -433,15 +433,15 @@ export default function ContactPage() {
                         placeholder="e.g. 98400 12345"
                         value={formData.phone}
                         onChange={handleChange}
-                        className="w-full text-sm px-4 py-3.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-[#FAF9F6]/40 focus:bg-white transition-all shadow-2xs"
+                        className="w-full text-sm px-3.5 py-2.5 sm:py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-[#FAF9F6]/40 focus:bg-white transition-all shadow-2xs"
                       />
                     </div>
                   </div>
 
                   {/* 3. LOCALITY & TIMELINE INPUTS */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="preferredLocation" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      <label htmlFor="preferredLocation" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
                         Target Locality
                       </label>
                       <select
@@ -449,7 +449,7 @@ export default function ContactPage() {
                         name="preferredLocation"
                         value={formData.preferredLocation}
                         onChange={handleChange}
-                        className="w-full text-sm px-4 py-3.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-white cursor-pointer shadow-2xs"
+                        className="w-full text-sm px-3.5 py-2.5 sm:py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-white cursor-pointer shadow-2xs"
                       >
                         <option value="All Locations">Any Prime Location in Chennai</option>
                         {locations.filter(l => l !== "All Locations").map(loc => (
@@ -461,7 +461,7 @@ export default function ContactPage() {
                     </div>
 
                     <div>
-                      <label htmlFor="targetTimeline" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      <label htmlFor="targetTimeline" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
                         Target Move-In Date / Timeline
                       </label>
                       <select
@@ -469,7 +469,7 @@ export default function ContactPage() {
                         name="targetTimeline"
                         value={formData.targetTimeline}
                         onChange={handleChange}
-                        className="w-full text-sm px-4 py-3.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-white cursor-pointer shadow-2xs"
+                        className="w-full text-sm px-3.5 py-2.5 sm:py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-white cursor-pointer shadow-2xs"
                       >
                         <option value="Immediate (Within 30 Days)">Immediate (Within 30 Days)</option>
                         <option value="1 to 3 Months">1 to 3 Months</option>
@@ -482,17 +482,17 @@ export default function ContactPage() {
 
                   {/* 4. SPECIFIC REQUIREMENTS */}
                   <div>
-                    <label htmlFor="message" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                    <label htmlFor="message" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
                       Specific Requirements or Questions (Optional)
                     </label>
                     <textarea
                       id="message"
                       name="message"
-                      rows={3.5}
+                      rows={3}
                       placeholder="e.g. Looking for 3 BHK near OMR or ECR under ₹1.5 Cr, or need to schedule a site inspection this weekend."
                       value={formData.message}
                       onChange={handleChange}
-                      className="w-full text-sm px-4 py-3.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-[#FAF9F6]/40 focus:bg-white transition-all shadow-2xs resize-none"
+                      className="w-full text-sm px-3.5 py-2.5 sm:py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#A88548] focus:border-[#A88548] bg-[#FAF9F6]/40 focus:bg-white transition-all shadow-2xs resize-none"
                     ></textarea>
                   </div>
 
@@ -519,11 +519,11 @@ export default function ContactPage() {
                   )}
 
                   {/* 6. SUBMIT BUTTON */}
-                  <div className="pt-2">
+                  <div className="pt-1">
                     <button
                       type="submit"
                       disabled={status === 'loading'}
-                      className="w-full inline-flex items-center justify-center gap-2.5 py-4 px-6 rounded-xl bg-gold-metallic text-white font-bold text-sm sm:text-base transition-all shadow-md active:scale-[0.98] disabled:opacity-50 cursor-pointer"
+                      className="w-full inline-flex items-center justify-center gap-2.5 py-3.5 px-6 rounded-xl bg-gold-metallic text-white font-bold text-sm sm:text-base transition-all shadow-md active:scale-[0.98] disabled:opacity-50 cursor-pointer"
                     >
                       <Send className="w-4 h-4" />
                       <span>
@@ -533,7 +533,7 @@ export default function ContactPage() {
                   </div>
 
                   {/* Privacy Assurance Note */}
-                  <p className="text-xs text-slate-400 text-center pt-2 flex items-center justify-center gap-1.5">
+                  <p className="text-xs text-slate-400 text-center flex items-center justify-center gap-1.5">
                     <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                     <span>100% Privacy Protected. TNRERA Reg: {BRAND.reraId}. No spam, ever.</span>
                   </p>
