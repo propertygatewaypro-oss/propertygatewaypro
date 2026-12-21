@@ -71,7 +71,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-[13px] sm:text-sm text-slate-600 leading-relaxed max-w-sm">
-              Chennai's premier real estate consultancy. Direct developer launches, luxury villas, and verified residential communities with 0% brokerage.
+              Chennai's premier real estate consultancy. Direct developer launches, luxury villas, and verified residential communities across Chennai.
             </p>
 
             <div className="pt-0.5">
@@ -98,7 +98,7 @@ export default function Footer() {
                   to="/properties?status=New+Launch" 
                   className="inline-block py-0.5 hover:text-[#A88548] hover:translate-x-1 transition-all duration-200"
                 >
-                  New Launches (0% Brokerage)
+                  New Launches
                 </Link>
               </li>
               <li>

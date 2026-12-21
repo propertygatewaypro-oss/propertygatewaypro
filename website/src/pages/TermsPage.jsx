@@ -155,16 +155,8 @@ export default function TermsPage() {
           {/* Section 7 */}
           <section className="space-y-4 border-b border-[#E7E2D8] pb-10">
             <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#181B22] tracking-tight">
-              7. Brokerage, Service Charges & Payments
+              7. Service Charges &amp; Payments
             </h2>
-            <div className="bg-[#FAF9F6] border border-[#E7E2D8] rounded-2xl p-6 space-y-2">
-              <h3 className="text-lg font-serif font-bold text-[#181B22]">
-                Zero Brokerage Advisory for Individual Homebuyers
-              </h3>
-              <p className="text-sm text-slate-700 leading-relaxed">
-                Property Gateway operates under a transparent <strong>Zero Brokerage policy for individual buyers</strong> purchasing primary residential apartments, villas, and new launches from our empaneled developer partners. Our advisory services, comparative market analysis, and site visit coordination are provided with zero brokerage charges to the homebuyer. Our services are compensated by developers through institutional marketing and channel partnership commissions.
-              </p>
-            </div>
             <p className="pt-2">
               <strong>Strict Prohibition on Cash Handling:</strong> Property Gateway advisors, relationship managers, and field staff are strictly prohibited from receiving physical cash from clients for any purpose. All payments toward property purchases, token advances, or stamp duty must be made directly to the authorized developer's registered escrow account via crossed account-payee cheque, RTGS, NEFT, or approved bank portal. Property Gateway disclaims all liability for any cash handed to any representative.
             </p>

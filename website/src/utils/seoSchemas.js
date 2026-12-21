@@ -13,7 +13,7 @@ export function getRealEstateAgentSchema() {
     "@id": `${SITE_URL}/#organization`,
     "name": BRAND.name,
     "legalName": "PROPERTY GATEWAY",
-    "description": "Tamil Nadu RERA licensed property consultancy in Chennai offering zero-brokerage new builder projects, title verification, and luxury residential sales.",
+    "description": "Tamil Nadu RERA licensed property consultancy in Chennai offering direct builder projects, title verification, and luxury residential sales.",
     "url": SITE_URL,
     "logo": `${SITE_URL}/logo.png`,
     "image": `${SITE_URL}/images/hero/hero-architectural-travertine.jpg`,

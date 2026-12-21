@@ -62,7 +62,7 @@ export default function RefundPolicyPage() {
               All property search assistance, requirement evaluations, tele-consultations, and guided on-site property inspections arranged by Property Gateway for primary residential developer projects in Chennai are <strong>entirely free of charge to prospective homebuyers</strong>.
             </p>
             <p>
-              We do not charge registration fees, viewing charges, or brokerage on primary new launches. Consequently, no refund obligations arise for standard website enquiries or site visits.
+              We do not charge registration fees or viewing charges on enquiries or site visits. Consequently, no refund obligations arise for standard website enquiries or site visits.
             </p>
           </section>
 

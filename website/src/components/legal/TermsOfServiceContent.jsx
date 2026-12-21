@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Check, AlertCircle } from 'lucide-react';
+import { Check, AlertCircle } from 'lucide-react';
 import { BRAND } from '../../utils/constants';
 
 export const TERMS_SECTIONS = [
@@ -14,7 +14,7 @@ export const TERMS_SECTIONS = [
   { id: 'user-responsibilities', number: '8', title: 'User Responsibilities & Due Diligence' },
   { id: 'property-enquiries', number: '9', title: 'Property Enquiries & Booking Disclaimers' },
   { id: 'site-visits', number: '10', title: 'Site Visits & Consultations' },
-  { id: 'brokerage-charges', number: '11', title: 'Brokerage & Advisory Charges' },
+  { id: 'brokerage-charges', number: '11', title: 'Advisory Fees & Engagement Terms' },
   { id: 'independent-verification', number: '12', title: 'Property Transactions & Legal Due Diligence' },
   { id: 'intellectual-property', number: '13', title: 'Intellectual Property Rights' },
   { id: 'third-party-websites', number: '14', title: 'Third-Party Websites & External Feeds' },
@@ -237,27 +237,18 @@ export default function TermsOfServiceContent() {
         </p>
       </section>
 
-      {/* 11. Brokerage and Advisory Charges */}
+      {/* 11. Advisory Fees and Engagement Terms */}
       <section id="brokerage-charges" className="scroll-mt-36 space-y-3.5 pt-6 border-t border-slate-100">
         <div className="flex items-center gap-2">
           <span className="w-7 h-7 rounded-lg bg-[#FAF9F6] text-[#7D5D2A] border border-[#E7E2D8] font-mono font-bold text-xs flex items-center justify-center">
             11
           </span>
           <h2 className="text-xl sm:text-2xl font-serif font-bold text-[#181B22] tracking-tight">
-            Brokerage & Advisory Charges
+            Advisory Fees &amp; Engagement Terms
           </h2>
         </div>
-        <div className="bg-[#FAF9F6] border-2 border-emerald-600/30 rounded-2xl p-5 space-y-2">
-          <h3 className="font-serif font-bold text-[#181B22] text-base flex items-center gap-2">
-            <ShieldCheck className="w-5 h-5 text-emerald-600" />
-            <span>Zero Brokerage Policy for Homebuyers</span>
-          </h3>
-          <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-            Property Gateway provides <strong>100% Zero Brokerage advisory services to individual homebuyers</strong> for primary builder new launches, pre-launches, and under-construction residential properties in Chennai. Our advisory and coordination costs are remunerated directly by partner developers as institutional channel partner fees.
-          </p>
-        </div>
-        <p className="text-xs text-slate-600 pt-1">
-          Specialized secondary resale facilitation, customized NRI tenant management, or bespoke corporate leasing mandates may attract clearly defined commercial advisory fees, which will always be agreed upon in a written contract prior to engagement.
+        <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          Property Gateway provides real estate channel partner advisory and home loan coordination services across Chennai. Any applicable service or mandate terms for specialized secondary resale or leasing engagements are communicated clearly in writing prior to engagement.
         </p>
       </section>
 

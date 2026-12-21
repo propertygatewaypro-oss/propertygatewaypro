@@ -101,8 +101,8 @@ export default function HomePage({ onOpenVisitModal }) {
 
   const faqs = [
     {
-      q: "Why is there 0% brokerage on new builder projects?",
-      a: `As your channel partner, we connect buyers with leading developers across Chennai under TNRERA (${BRAND.reraId}). We utilize our deep market knowledge to identify properties that align with your goals, simplify complex negotiations, verify documentation, and ensure transparency at every stage — providing end-to-end support with ₹0 buyer brokerage.`
+      q: "How does Property Gateway connect homebuyers with developers?",
+      a: `As your channel partner, we connect buyers with leading developers across Chennai under TNRERA (${BRAND.reraId}). We utilize our deep market knowledge to identify properties that align with your goals, simplify complex negotiations, verify documentation, and ensure transparency at every stage — providing end-to-end support.`
     },
     {
       q: "How do Property Site Visits work?",
@@ -131,7 +131,7 @@ export default function HomePage({ onOpenVisitModal }) {
     <div className="space-y-0">
       <SEO
         title="Verified Chennai Real Estate & RERA Approved Properties"
-        description="Explore RERA-approved luxury apartments, beachside villas along ECR, and gated communities along OMR Chennai. Direct developer pricing, title verification & 0% buyer brokerage."
+        description="Explore RERA-approved luxury apartments, beachside villas along ECR, and gated communities along OMR Chennai. Direct developer pricing & verified legal documentation."
         canonicalUrl="/"
         schemaData={homeSchema}
       />
@@ -157,7 +157,7 @@ export default function HomePage({ onOpenVisitModal }) {
                 Featured Projects Across Chennai
               </h2>
               <p className="text-sm sm:text-[14.5px] text-slate-600 mt-1.5 max-w-xl leading-relaxed">
-                Direct developer pricing, CMDA/DTCP legal approvals, and 0% brokerage on all new launches.
+                Direct developer pricing and CMDA/DTCP legal approvals on all new launches.
               </p>
             </div>
 
@@ -357,7 +357,7 @@ export default function HomePage({ onOpenVisitModal }) {
               Frequently Asked <span className="text-[#A88548]">Questions</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-xl mx-auto leading-relaxed px-2 sm:px-0">
-              Everything you need to know about our zero-brokerage advisory, TNRERA approvals, and guided property site visits.
+              Everything you need to know about our real estate advisory, TNRERA approvals, and guided property site visits.
             </p>
           </div>
 

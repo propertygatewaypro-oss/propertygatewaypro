@@ -79,7 +79,7 @@ export default function PropertiesPage() {
   return (
     <div className="bg-brand-canvas-base min-h-screen py-10">
       <SEO
-        title="Verified Chennai Properties For Sale & Rent | RERA Approved Flats & Villas"
+        title="Verified Chennai Properties For Sale | RERA Approved Flats & Villas"
         description="Browse RERA-approved luxury apartments, beachside villas along ECR, and gated communities along OMR Chennai. Filter by budget, BHK, location, and possession status."
         canonicalUrl="/properties"
         schemaData={breadcrumbSchema}
@@ -92,7 +92,7 @@ export default function PropertiesPage() {
             Chennai Real Estate Catalog
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-brand-navy-950 tracking-tight mt-2">
-            Verified Properties for Sale & Rent
+            Verified Properties for Sale
           </h1>
           <p className="text-sm text-slate-600 mt-1">
             Browse RERA-approved apartments, sea-facing villas, residential plots, and grade-A offices in Chennai.

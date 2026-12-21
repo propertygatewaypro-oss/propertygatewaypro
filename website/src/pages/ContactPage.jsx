@@ -212,7 +212,7 @@ export default function ContactPage() {
               Let’s Connect & <span className="text-gold-metallic">Find Your Next Property</span>
             </h1>
             <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-sans max-w-2xl">
-              Zero brokerage on new builder projects, 30-year parent title verification, and personalized site inspections across Chennai.
+              Direct developer pricing, 30-year parent title verification, and personalized site inspections across Chennai.
             </p>
           </div>
 
@@ -228,7 +228,7 @@ export default function ContactPage() {
               <div className="w-8 h-8 rounded-lg bg-[#A88548]/15 flex items-center justify-center text-[#7D5D2A] shrink-0">
                 <ShieldCheck className="w-4 h-4" />
               </div>
-              <span>0% Brokerage on New Launches</span>
+              <span>Direct Developer Launches</span>
             </div>
             <div className="flex items-center gap-3 text-xs sm:text-sm text-slate-700 font-medium">
               <div className="w-8 h-8 rounded-lg bg-[#A88548]/15 flex items-center justify-center text-[#7D5D2A] shrink-0">

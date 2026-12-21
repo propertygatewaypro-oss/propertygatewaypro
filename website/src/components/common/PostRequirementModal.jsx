@@ -13,7 +13,7 @@ const FAMILY_SLIDES = [
   {
     image: '/images/families/chennai-couple-villa-keys.webp',
     title: 'ECR Seaside Villa Handover',
-    subtitle: 'Zero brokerage on direct developer launches with legal due diligence.'
+    subtitle: 'Direct developer launches with verified legal due diligence.'
   },
   {
     image: '/images/families/chennai-family-balcony-sunset.webp',

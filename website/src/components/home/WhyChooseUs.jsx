@@ -121,8 +121,8 @@ export default function WhyChooseUs() {
       index: "02",
       tag: "REAL ESTATE PARTNER",
       title: "Seamless Property Search",
-      description: "As your channel partner, we connect you with leading developers at ₹0 brokerage. We simplify complex negotiations, verify documentation, and provide end-to-end support.",
-      highlight: "Leading Developers & ₹0 Brokerage"
+      description: "As your channel partner, we connect you with leading developers across Chennai. We simplify complex negotiations, verify documentation, and provide end-to-end support.",
+      highlight: "Leading Developers & Verified Projects"
     },
     {
       index: "03",

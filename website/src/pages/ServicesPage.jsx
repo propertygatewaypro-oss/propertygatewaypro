@@ -82,7 +82,7 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-[#FAF9F6] text-slate-800 pb-12">
       <SEO
         title="Real Estate Channel Partner & Hassle-Free Home Loans | Property Gateway Chennai"
-        description="Property Gateway: Authorized real estate channel partner connecting buyers with leading developers at 0% brokerage, and institutional home loan partner offering hassle-free loans with minimal documentation."
+        description="Property Gateway: Authorized real estate channel partner connecting buyers with leading developers, and institutional home loan partner offering hassle-free loans with minimal documentation."
         canonicalUrl="/services"
         schemaData={servicesSchema}
       />
@@ -140,7 +140,7 @@ export default function ServicesPage() {
                 isHeroLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
               }`}
             >
-              A tradition of legal clarity, zero buyer brokerage, and institutional due diligence. Whether you are acquiring a family home, investing from overseas, or liquidating a high-value property, our dedicated advisory desk manages your entire journey.
+              A tradition of legal clarity, transparent pricing, and institutional due diligence. Whether you are acquiring a family home, investing from overseas, or liquidating a high-value property, our dedicated advisory desk manages your entire journey.
             </p>
 
             <div 
@@ -170,7 +170,7 @@ export default function ServicesPage() {
 
           {/* Key Metrics Strip (With Smooth Deceleration Counter Animation) */}
           <div 
-            className={`grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-8 pt-7 border-t border-[#E7E2D8] max-w-4xl transition-all duration-700 ease-out delay-350 ${
+            className={`grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mt-8 pt-7 border-t border-[#E7E2D8] max-w-3xl transition-all duration-700 ease-out delay-350 ${
               isHeroLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
             }`}
           >
@@ -199,21 +199,6 @@ export default function ServicesPage() {
               </div>
               <div className="text-xs text-slate-600 mt-1 uppercase tracking-wider font-sans font-semibold">
                 Successful Closures
-              </div>
-            </div>
-
-            <div className="p-3.5 sm:p-4 rounded-2xl bg-white border border-[#E7E2D8] shadow-2xs group hover:border-[#A88548] hover:shadow-xs transition-all duration-300">
-              <div className="text-2xl sm:text-3xl font-serif font-bold text-[#7D5D2A]">
-                <AnimatedStatCounter 
-                  start={2} 
-                  end={0} 
-                  suffix="%" 
-                  trigger={isHeroLoaded} 
-                  duration={1600} 
-                />
-              </div>
-              <div className="text-xs text-slate-600 mt-1 uppercase tracking-wider font-sans font-semibold">
-                Buyer Brokerage
               </div>
             </div>
 
@@ -295,7 +280,7 @@ export default function ServicesPage() {
                     </div>
                     <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
                       <CheckCircle2 className="w-4 h-4 text-[#A88548] shrink-0 mt-0.5" />
-                      <span><strong>Simplified Negotiations:</strong> 100% pricing transparency with zero buyer brokerage</span>
+                      <span><strong>Simplified Negotiations:</strong> 100% pricing transparency &amp; verified documentation</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
                       <CheckCircle2 className="w-4 h-4 text-[#A88548] shrink-0 mt-0.5" />
